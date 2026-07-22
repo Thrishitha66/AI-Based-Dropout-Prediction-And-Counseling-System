@@ -1,0 +1,10 @@
+[theme]
+primaryColor = "#4CAF50"  # A pleasant green for buttons and accents
+backgroundColor = "#E8F5E9"  # Light greenish background
+secondaryBackgroundColor = "#C8E6C9"  # Sidebar background
+textColor = "#1B5E20"  # Dark green text
+
+[theme.sidebar]
+backgroundColor = "#A5D6A7"  # A slightly darker sidebar background
+
+
